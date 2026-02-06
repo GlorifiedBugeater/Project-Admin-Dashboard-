@@ -9,7 +9,7 @@ body {
 
 .mainContainer {
     display: grid;
-    grid-template: 1fr / 1fr 7fr;
+    grid-template: 1080px / 200px 1000px;
 }
 
 .sidebar {
@@ -55,10 +55,54 @@ body {
 
 .mainContent {
     display: grid;
-    grid-template: 1fr / 3fr 1fr;
+    grid-template: 1fr / 2fr 1fr;
 }
 
 .projectCardsContainer {
     display: grid;
-    grid-template: 20px repeat(4, 4fr) / repeat(2, minmax(50px, 300px));
+    grid-template: 20px repeat(4, minmax(150px, 250px)) / repeat(2, minmax(50px, 300px));
+    gap: 10px;
+    align-items: center;
+    
+  
+}
+
+.projectsName {
+    grid-area: 1 / 1 / 2 /1;
+}
+
+.projectCard1 {
+    grid-area: 2 / 1 / 3 / 2;
+}
+
+.projectCard2 {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+.projectCard3 {
+    grid-area: 3 / 1 / 4 / 2;
+}
+
+.projectCard4 {
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+.projectCard5 {
+    grid-area: 4 / 1 / 5 / 2;
+}
+
+.projectCard6 {
+    grid-area: 4 / 2 / 5 / 3;
+}
+
+.righterSide {
+    display: grid;
+    grid-template: 20px 1fr 1fr / 1fr;
+}
+
+.projectCard1, .projectCard2, .projectCard3, .projectCard4, .projectCard5, .projectCard6 {
+    background-color: #ffe7bd;
+    box-shadow: 3px 6px 11px 0px rgba(0,0,0,0.46);
+    border-radius: 5px;
+    border-width: 2px;
 }
