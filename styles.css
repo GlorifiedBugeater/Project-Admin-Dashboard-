@@ -18,12 +18,16 @@ body {
     grid-template: 70px repeat(10, minmax(20px, 50px ))  / 1fr ;
     justify-items: start;
     gap: 10px;
+    background-color: #0b8a5b;
+    border: 10px solid #0b8a5b;
+    color: #fafafa;
 }
 
 .rightSide {
     grid-area: 1 / 2 / 2 / 3;
     display: grid;
     grid-template: 1fr 2fr 8fr / 1fr;
+    border: 20px solid #fafafa;
 }
 
 .header {
@@ -61,7 +65,7 @@ body {
 .projectCardsContainer {
     display: grid;
     grid-template: 20px repeat(4, minmax(150px, 250px)) / repeat(2, minmax(50px, 300px));
-    gap: 10px;
+    gap: 15px;
     align-items: center;
     
   
@@ -104,5 +108,5 @@ body {
     background-color: #ffe7bd;
     box-shadow: 3px 6px 11px 0px rgba(0,0,0,0.46);
     border-radius: 5px;
-    border-width: 2px;
+    border: 10px solid #ffe7bd;
 }
